@@ -1,4 +1,4 @@
-# 
+# 高级 GitHub Desktop 预设 Mac OS版 | 安全 GitHub Desktop 预设 PC Windows版。集成 分支管理 和 项目管理器，跨平台性能最大化。
 
 
 
